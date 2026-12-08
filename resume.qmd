@@ -6,7 +6,7 @@ title: Herman Dolder's CV
 Student, Software-Engineer, Certified Data Scientist
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
+<a href="dolderhe@gmail.com">dolderhe@gmail.com</a>
 
 <!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
 | <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
