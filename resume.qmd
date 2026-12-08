@@ -3,7 +3,7 @@ layout: cv
 title: Herman Dolder's CV
 ---
 # Herman Dolder
-Student, thinker, creator
+Student, Software-Engineer, Certified Data Scientist
 
 <div id="webaddress">
 <a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
